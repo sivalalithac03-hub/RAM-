@@ -1,0 +1,17 @@
+Time=0  | WE=0 | Address=00 | Data_In=0  | Data_Out=x
+
+Time=10 | WE=1 | Address=00 | Data_In=10 | Data_Out=0
+
+Time=20 | WE=1 | Address=01 | Data_In=20 | Data_Out=0
+
+Time=30 | WE=1 | Address=10 | Data_In=30 | Data_Out=0
+
+Time=40 | WE=1 | Address=11 | Data_In=40 | Data_Out=0
+
+Time=50 | WE=0 | Address=00 | Data_In=40 | Data_Out=10
+
+Time=60 | WE=0 | Address=01 | Data_In=40 | Data_Out=20
+
+Time=70 | WE=0 | Address=10 | Data_In=40 | Data_Out=30
+
+Time=80 | WE=0 | Address=11 | Data_In=40 | Data_Out=40
